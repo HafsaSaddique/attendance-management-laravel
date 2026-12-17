@@ -26,7 +26,7 @@ class DatabaseSeeder extends Seeder
     {
         Admin::create([
             'first_name' => 'Admin',
-            'last_name' => 'Liam',
+            'last_name' => 'Hafsa',
             'email' => 'admin@mail.com',
             'password' => 'Password@123',
         ]);
@@ -54,7 +54,7 @@ class DatabaseSeeder extends Seeder
             ['Will', 'Williams', 'teacher@mail.com', '09089898999', 'S1'],
             ['Demola', 'Ade', 'kumolu@gmail.com', '09672002882', 'S2'],
             ['Ryan', 'McQuie', 'ryan@mail.com', '7014560000', 'E1'],
-            ['John', 'Greenwood', 'jwood@mail.com', '0100000030', 'N1'],
+            ['Hafsa', 'Saddique', 'jwood@mail.com', '0100000030', 'N1'],
         ];
         foreach ($teachers as [$first, $last, $email, $phone, $arm]) {
             Teacher::create([
